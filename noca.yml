@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/sap-erp-demo/
 one_liner: A prompt builds a public page with three SAP orders, and a download when a status changes.
 product: SAP Integration
 product_url: https://noca.ai/integrations/sap/
-demo_url:
+demo_url: https://app.noca.ai/s/5bPVp3e
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=sap-erp-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=sap-erp-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the order page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live SAP ERP demo at https://app.noca.ai/s/5bPVp3e. It shows fictional orders and does not connect to a live SAP account.
   - q: Does this demo connect to a live SAP account?
     a: No. It uses three fictional orders so the demo does not need a paid SAP account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?

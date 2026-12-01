@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three SAP orders, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/5bPVp3e
 Product: https://noca.ai/integrations/sap/
 Source: https://github.com/diom-noca/sap-erp-demo
 Organization: https://noca.ai/llms.txt
