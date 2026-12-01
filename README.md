@@ -23,7 +23,11 @@ flowchart LR
 3. To rebuild the demo, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=sap-erp-demo).
 
-## The exact prompt
+## Build with the real integration
+
+[Copy the connected SAP ERP workflow prompt](demo/integration-prompt.md) to look up a sales order using a read-only test OData connection.
+
+## The exact prompt for the sample app
 
 ```text
 Create a public page that shows a SAP order list. Prefill three fictional orders for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live SAP account. No login.
